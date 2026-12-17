@@ -993,3 +993,4 @@ module i2c_controller_fsm import i2c_pkg::*;
 //  `ASSERT(SclSdaChangeNotSimultaneous_A, !(host_enable_i && (scl_d != scl_q) && (sda_d != sda_q)))
 
 endmodule
+// rebuild test M: comment only

@@ -889,3 +889,4 @@ module i2c_core import i2c_pkg::*;
   `ASSERT_INIT(AcqFifoDepthValid_A, AcqFifoDepth > 0 && AcqFifoDepthW <= MaxFifoDepthW)
 
 endmodule
+// rebuild test M: comment only

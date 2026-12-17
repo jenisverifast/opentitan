@@ -1042,3 +1042,4 @@ module i2c_target_fsm import i2c_pkg::*;
   `ASSERT(AcqFifoDeepEnough_A, AcqFifoDepth > 2)
 
 endmodule
+// rebuild test M: comment only

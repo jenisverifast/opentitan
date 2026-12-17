@@ -320,3 +320,4 @@ import i2c_reg_pkg::AcqFifoDepth;
           |=> $stable(tx_fifo_wvalid_i) && $stable(tx_fifo_wdata_i))
 
 endmodule
+// rebuild test M: comment only

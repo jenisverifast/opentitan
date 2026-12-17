@@ -60,3 +60,4 @@ package i2c_pkg;
   } acknack_e;
 
 endpackage : i2c_pkg
+// rebuild test M: comment only

@@ -61,3 +61,4 @@ module spi_host_command_queue #(
   assign qd_o = 4'(cmd_depth);
 
 endmodule : spi_host_command_queue
+// rebuild test M: comment only

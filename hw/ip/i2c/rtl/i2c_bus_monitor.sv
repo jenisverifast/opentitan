@@ -304,3 +304,4 @@ module i2c_bus_monitor import i2c_pkg::*;
   assign event_host_timeout_o = !target_idle_i && bus_inactive_timeout_det;
 
 endmodule
+// rebuild test M: comment only

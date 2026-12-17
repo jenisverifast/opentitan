@@ -420,3 +420,4 @@ package uart_reg_pkg;
   };
 
 endpackage
+// rebuild test M: comment only

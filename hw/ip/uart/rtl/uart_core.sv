@@ -523,3 +523,4 @@ module uart_core (
   assign unused_reg = ^reg2hw.alert_test;
 
 endmodule
+// rebuild test M: comment only

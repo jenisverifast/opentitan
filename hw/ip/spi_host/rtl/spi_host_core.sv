@@ -153,3 +153,4 @@ module spi_host_core #(
   );
 
 endmodule : spi_host_core
+// rebuild test M: comment only

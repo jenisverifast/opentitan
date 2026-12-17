@@ -51,3 +51,4 @@ module spi_host_byte_select (
   );
 
 endmodule : spi_host_byte_select
+// rebuild test M: comment only

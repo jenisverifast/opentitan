@@ -64,3 +64,4 @@ module spi_host_byte_merge (
   );
 
 endmodule : spi_host_byte_merge
+// rebuild test M: comment only

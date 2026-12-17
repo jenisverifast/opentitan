@@ -266,3 +266,4 @@ module i2c_fifo_sync_sram_adapter #(
   // We must never be in an erroneous state (impossible without functional defects).
   `ASSERT(NoErr_A, !err_o)
 endmodule
+// rebuild test M: comment only
