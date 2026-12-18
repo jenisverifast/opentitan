@@ -27,6 +27,7 @@ module aes_core
   parameter masking_lfsr_seed_t  RndCnstMaskingLfsrSeed   = RndCnstMaskingLfsrSeedDefault,
   parameter masking_lfsr_perm_t  RndCnstMaskingLfsrPerm   = RndCnstMaskingLfsrPermDefault
 ) (
+  input  logic [2:0]                  v3_test_i,
   input  logic                        clk_i,
   input  logic                        rst_ni,
   input  logic                        rst_shadowed_ni,
