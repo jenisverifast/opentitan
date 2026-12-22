@@ -62,6 +62,7 @@ module aes_core
   logic                                       vq_rebuild_test_s; // rebuild test S: one new signal
   logic                                       vq_rebuild_test_b; // k8s rebuild test B: one new signal
   logic                                       vq_rebuild_test_e; // k8s rebuild test E: one new signal (rebuild memory test)
+  logic                                       vq_rebuild_test_f; // k8s rebuild test F: one new signal (paged rebuild test)
   logic                                       ctrl_qe;
   logic                                       ctrl_we;
   logic                                       ctrl_phase;
