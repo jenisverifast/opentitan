@@ -60,6 +60,7 @@ module aes_core
 
   // Signals
   logic                                       vq_rebuild_test_s; // rebuild test S: one new signal
+  logic                                       vq_rebuild_test_b; // k8s rebuild test B: one new signal
   logic                                       ctrl_qe;
   logic                                       ctrl_we;
   logic                                       ctrl_phase;
