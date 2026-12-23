@@ -66,6 +66,7 @@ module aes_core
   logic                                       vq_rebuild_test_g; // k8s rebuild test G: one more new signal
   logic                                       vq_rebuild_test_h; // k8s rebuild test H: one new signal (merged main)
   logic                                       vq_rebuild_test_k; // k8s rebuild test K: one new signal (Meet no-limit setup)
+  logic                                       vq_rebuild_test_l; // k8s rebuild test L: one new signal (Meet-only code test)
   logic                                       ctrl_qe;
   logic                                       ctrl_we;
   logic                                       ctrl_phase;
