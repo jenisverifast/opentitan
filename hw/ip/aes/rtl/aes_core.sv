@@ -68,6 +68,7 @@ module aes_core
   logic                                       vq_rebuild_test_k; // k8s rebuild test K: one new signal (Meet no-limit setup)
   logic                                       vq_rebuild_test_l; // k8s rebuild test L: one new signal (Meet-only code test)
   logic                                       vq_rebuild_test_m; // k8s rebuild test M: one new signal (Meet + both fixes)
+  logic                                       vq_rebuild_test_n; // server rebuild test N: one new signal (team server)
   logic                                       ctrl_qe;
   logic                                       ctrl_we;
   logic                                       ctrl_phase;
